@@ -137,6 +137,7 @@ a:active {
     text-align: center;
     font-size: 26px;
     transition: 0.3s;
+    color: #0088e2;
 }
 
 .sobre-caixa .redes-sociais a i:hover {
@@ -243,17 +244,16 @@ a:active {
 }
 
 .ver-projetos:hover {
-    color: #00d2ff !important;
     text-decoration: underline !important;
 }
 
 .projetos-card:hover .ver-projetos {
-    color: #4d7cfe;
     opacity: 0.9;
+    text-decoration: underline !important;
 }
 
 .projetos-card:hover .info-projetos {
-    color: var(--secundaria);
+    color: rgb(255, 255, 255);
     opacity: 0.9;
 }
 
@@ -379,6 +379,7 @@ a:active {
 .react i { color: #61dafb; }
 .node i { color: #68a063; }
 .type i { color: #0088e2; }
+.next i { color: #ffffff; }
 
 .card span {
     display: block;
@@ -400,7 +401,7 @@ a:active {
 .ver-projetos, 
 .ver-projetos:visited, 
 .ver-projetos:active {
-    color: #4d7cfe !important; /* Azul original */
+    color: #61dafb !important; /* Azul original */
     text-decoration: none;
     transition: color 0.3s ease;
 }
@@ -409,7 +410,7 @@ a:active {
 .conjunto-links a:link,
 .conjunto-links a:visited,
 .conjunto-links a:active {
-    color: #4d7cfe !important; /* Azul original do card */
+    color: #38bdf8 !important; /* Azul original do card */
     text-decoration: none !important;
     font-weight: 500;
     white-space: nowrap;
@@ -419,7 +420,7 @@ a:active {
 
 .conjunto-links a:hover,
 .conjunto-links a:visited:hover {
-    color: #38bdf8 !important; /* Seu azul super claro/neon */
+    color: #9443d8 !important; /* Seu azul super claro/neon */
     text-decoration: underline !important;
 }
 
